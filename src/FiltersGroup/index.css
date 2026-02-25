@@ -1,0 +1,40 @@
+.filters-container {
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+}
+
+.filters-container h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #f8fafc;
+}
+
+.filters-container ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+}
+
+.filters-container li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.filters-container input[type='checkbox'],
+.filters-container input[type='radio'] {
+  margin-right: 8px;
+  cursor: pointer;
+  accent-color: #4f46e5; /* violet-blue */
+}
+
+.filters-container label {
+  font-size: 14px;
+  color: #e2e8f0;
+  cursor: pointer;
+}
+
+.filters-container input[type='checkbox']:checked + label,
+.filters-container input[type='radio']:checked + label {
+  color: #60a5fa;
+}
